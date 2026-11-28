@@ -1,0 +1,12 @@
+.countdown {
+  padding-top: 0.75rem;
+  border-top: 1px solid #e5e7eb;
+  text-align: center;
+  font-size: 0.75rem;
+  color: #666666;
+}
+
+.countdown-time {
+  font-variant-numeric: tabular-nums;
+  font-weight: 600;
+}

@@ -13,3 +13,23 @@ export function getPreviousDateKey(dateKey: string): string {
 
   return date.toISOString().slice(0, 10)
 }
+
+export function getMillisecondsUntilMidnight(date: Date): number {
+  const midnight = new Date(date.getTime())
+
+  midnight.setHours(24, 0, 0, 0)
+
+  return midnight.getTime() - date.getTime()
+}
+
+export function formatCountdown(milliseconds: number): string {
+  const totalSeconds = Math.ceil(milliseconds / 1000)
+
+  const hours = Math.floor(totalSeconds / 3600)
+  const minutes = Math.floor((totalSeconds % 3600) / 60)
+  const seconds = totalSeconds % 60
+
+  return [hours, minutes, seconds]
+    .map(value => String(value).padStart(2, '0'))
+    .join(':')
+}

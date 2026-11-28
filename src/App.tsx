@@ -5,6 +5,8 @@ import {
   loadProgressHistory,
   saveProgressHistory,
 } from './services/progressStorage'
+import Countdown from './components/Countdown/Countdown'
+import { useCurrentTime } from './hooks/useCurrentTime'
 import { getLocalDateKey } from './utils/dates'
 import { calculateStreaks } from './utils/streaks'
 import type { ProgressHistory } from './services/progressStorage'
@@ -31,7 +33,8 @@ const DAILY_TASKS = [
 ]
 
 function App() {
-  const [today] = useState(() => getLocalDateKey(new Date()))
+  const currentTime = useCurrentTime()
+  const today = getLocalDateKey(currentTime)
   const [progressHistory, setProgressHistory] = useState<ProgressHistory | null>(null)
   const [storageError, setStorageError] = useState<string | null>(null)
   const [isSaving, setIsSaving] = useState(false)
@@ -159,6 +162,7 @@ function App() {
         currentStreak={currentStreak}
         bestStreak={bestStreak}
       />
+      <Countdown currentTime={currentTime} />
     </main>
   )
 }
