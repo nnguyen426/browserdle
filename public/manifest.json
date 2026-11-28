@@ -1,0 +1,10 @@
+{
+  "manifest_version": 3,
+  "name": "Browserdle",
+  "version": "0.1.0",
+  "description": "Take a break and play the daily browse game.",
+  "action": {
+    "default_title": "Browserdle",
+    "default_popup": "index.html"
+  }
+}

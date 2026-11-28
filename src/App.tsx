@@ -4,7 +4,7 @@ function App() {
   return (
     <main className="app">
       <h1>Browserdle</h1>
-      <p>Browse something new every day.</p>
+      <p>Take a break and play the daily browse game.</p>
     </main>
   )
 }

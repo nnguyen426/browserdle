@@ -1,15 +1,15 @@
 .app {
-  padding: 24px;
+  padding: 1.5rem;
   text-align: center;
 }
 
 .app h1 {
-  margin: 0 0 8px;
-  font-size: 28px;
+  margin: 0 0 0.5rem;
+  font-size: 1.75rem;
 }
 
 .app p {
   margin: 0;
-  font-size: 14px;
+  font-size: 0.875rem;
   color: #666666;
 }
