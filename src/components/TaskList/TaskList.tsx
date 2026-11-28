@@ -9,12 +9,14 @@ interface TaskListProps {
   tasks: readonly Task[]
   completedTaskIds: readonly number[]
   onTaskToggle: (taskId: number) => void
+  disabled: boolean
 }
 
-function TaskList ({ 
+function TaskList({
   tasks,
-  completedTaskIds, 
+  completedTaskIds,
   onTaskToggle,
+  disabled,
 }: TaskListProps) {
   return (
     <section className="task-list">
@@ -24,10 +26,11 @@ function TaskList ({
         {tasks.map(task => (
           <li key={task.id}>
             <label className="task-list-item">
-              <input 
-                type="checkbox" 
+              <input
+                type="checkbox"
                 checked={completedTaskIds.includes(task.id)}
                 onChange={() => onTaskToggle(task.id)}
+                disabled={disabled}
               />
               <span>{task.description}</span>
             </label>

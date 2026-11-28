@@ -3,6 +3,7 @@
   "name": "Browserdle",
   "version": "0.1.0",
   "description": "Take a break and play the daily browse game.",
+  "permissions": ["storage"],
   "action": {
     "default_title": "Browserdle",
     "default_popup": "index.html"

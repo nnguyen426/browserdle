@@ -5,7 +5,7 @@ interface Streaks {
   bestStreak: number
 }
 
-export function calculateStreak(
+export function calculateStreaks(
   completedDates: readonly string[],
   today: string,
 ): Streaks {
