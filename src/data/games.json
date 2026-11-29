@@ -24,12 +24,6 @@
     "url": "https://www.antiwordle.com/"
   },
   {
-    "id": 5,
-    "name": "Artle",
-    "description": "Identify an artist from their works.",
-    "url": "https://www.nga.gov/artle.html"
-  },
-  {
     "id": 6,
     "name": "Balance Grid",
     "description": "Fill a grid with balanced arrangements of two symbols.",
@@ -52,12 +46,6 @@
     "name": "Bandle",
     "description": "Identify a song as its instrumental layers are added.",
     "url": "https://bandle.app/"
-  },
-  {
-    "id": 10,
-    "name": "Bigger vs",
-    "description": "Estimate the relative sizes of real objects.",
-    "url": "https://biggervs.com/"
   },
   {
     "id": 11,
@@ -84,28 +72,10 @@
     "url": "https://boxofficega.me/"
   },
   {
-    "id": 15,
-    "name": "Bracket City",
-    "description": "Solve nested clues to uncover a sentence.",
-    "url": "https://www.theatlantic.com/games/bracket-city/"
-  },
-  {
-    "id": 16,
-    "name": "Campsite",
-    "description": "Place tents beside trees while satisfying grid clues.",
-    "url": "https://campsite.daily-game.page/"
-  },
-  {
     "id": 17,
     "name": "Cardle",
     "description": "Identify a car from progressively revealed photographs.",
     "url": "https://cardledaily.com/"
-  },
-  {
-    "id": 18,
-    "name": "Cell Tower",
-    "description": "Assemble words in an interlocking tower.",
-    "url": "https://www.andrewt.net/puzzles/cell-tower"
   },
   {
     "id": 19,
@@ -114,22 +84,10 @@
     "url": "https://cemantle.certitudes.org/"
   },
   {
-    "id": 20,
-    "name": "Chartered",
-    "description": "Locate historical events on a map and estimate their dates.",
-    "url": "https://playchartered.com/"
-  },
-  {
     "id": 21,
     "name": "Chemdle",
     "description": "Deduce a mystery chemical compound.",
     "url": "https://www.chemdle.com/"
-  },
-  {
-    "id": 22,
-    "name": "Chess.com Daily Puzzle",
-    "description": "Find a tactical solution in a chess position.",
-    "url": "https://www.chess.com/daily-chess-puzzle"
   },
   {
     "id": 23,
@@ -498,12 +456,6 @@
     "url": "https://griffinley.com/margaret-brown/how-far-off.html"
   },
   {
-    "id": 84,
-    "name": "HowLongToBeat Daily",
-    "description": "Identify games using playtime and other clues.",
-    "url": "https://howlongtobeat.com/play"
-  },
-  {
     "id": 85,
     "name": "Immaculate Footy",
     "description": "Fill a grid with qualifying football players.",
@@ -574,12 +526,6 @@
     "name": "Lex Mini Crossword",
     "description": "Complete a small crossword puzzle.",
     "url": "https://lex.games/mini/"
-  },
-  {
-    "id": 97,
-    "name": "Lichess Daily Puzzle",
-    "description": "Solve a daily tactical chess position.",
-    "url": "https://lichess.org/training/daily"
   },
   {
     "id": 98,
@@ -708,22 +654,10 @@
     "url": "https://nynr.day/"
   },
   {
-    "id": 119,
-    "name": "Octordle",
-    "description": "Solve eight hidden words at once.",
-    "url": "https://www.britannica.com/games/octordle/"
-  },
-  {
     "id": 120,
     "name": "One Step Late",
     "description": "Coordinate your movements with a delayed shadow.",
     "url": "https://arkai.win/games/one-step-late/"
-  },
-  {
-    "id": 121,
-    "name": "One Up Puzzle",
-    "description": "Fill a number grid without violating its constraints.",
-    "url": "https://www.oneuppuzzle.com/"
   },
   {
     "id": 122,
@@ -742,12 +676,6 @@
     "name": "Picsey",
     "description": "Identify an image from sampled pixels.",
     "url": "https://picsey.io/"
-  },
-  {
-    "id": 125,
-    "name": "Pictle",
-    "description": "Identify a hidden picture as it is revealed.",
-    "url": "https://pictle.org/"
   },
   {
     "id": 126,
@@ -772,12 +700,6 @@
     "name": "Plotwords",
     "description": "Identify a film using plot keywords.",
     "url": "https://plotwords.com/daily"
-  },
-  {
-    "id": 130,
-    "name": "Poeltl",
-    "description": "Identify an NBA player from attribute clues.",
-    "url": "https://poeltl.nbpa.com/"
   },
   {
     "id": 131,
@@ -838,12 +760,6 @@
     "name": "Relatle",
     "description": "Find a path between related musical artists.",
     "url": "https://relatle.io/"
-  },
-  {
-    "id": 141,
-    "name": "Revealed",
-    "description": "Identify an image as more clues appear.",
-    "url": "https://www.britannica.com/games/revealed"
   },
   {
     "id": 142,
@@ -912,12 +828,6 @@
     "url": "https://shikakuofthe.day/"
   },
   {
-    "id": 153,
-    "name": "Shinro Garden",
-    "description": "Locate flowers using directional and numerical clues.",
-    "url": "https://shinro-garden.daily-game.page/"
-  },
-  {
     "id": 154,
     "name": "Shople",
     "description": "Deduce a mystery brand from company attributes.",
@@ -972,12 +882,6 @@
     "url": "https://squishybilliards.com/"
   },
   {
-    "id": 163,
-    "name": "Stacks",
-    "description": "Solve a sequence of linked word clues.",
-    "url": "https://www.theatlantic.com/games/stacks/"
-  },
-  {
     "id": 164,
     "name": "Stardle",
     "description": "Identify an astronomical object using data clues.",
@@ -1014,18 +918,6 @@
     "url": "https://summle.net/"
   },
   {
-    "id": 170,
-    "name": "Sumplete",
-    "description": "Remove numbers to match row and column totals.",
-    "url": "https://sumplete.com/daily"
-  },
-  {
-    "id": 171,
-    "name": "Sunset",
-    "description": "Identify the six matching sets in a board.",
-    "url": "https://sunset.daily-game.page/"
-  },
-  {
     "id": 172,
     "name": "The Wiki Game Daily",
     "description": "Navigate between Wikipedia articles through links.",
@@ -1042,12 +934,6 @@
     "name": "Thrice",
     "description": "Answer three trivia questions using limited guesses.",
     "url": "https://thrice.geekswhodrink.com/"
-  },
-  {
-    "id": 175,
-    "name": "Tightrope",
-    "description": "Answer consecutive questions correctly.",
-    "url": "https://www.britannica.com/quiz/tightrope"
   },
   {
     "id": 176,
@@ -1072,12 +958,6 @@
     "name": "Travle",
     "description": "Find a route between countries through shared borders.",
     "url": "https://travle.earth/"
-  },
-  {
-    "id": 180,
-    "name": "Triplet",
-    "description": "Find three letters that complete multiple words.",
-    "url": "https://triplet.daily-game.page/"
   },
   {
     "id": 181,
@@ -1198,5 +1078,389 @@
     "name": "Worldle",
     "description": "Identify a country from its outline.",
     "url": "https://worldle.teuteuf.fr/"
+  },
+  {
+    "id": 201,
+    "name": "Horsle",
+    "description": "Play a horse-themed parody of Wordle.",
+    "url": "https://cabletwo.net/horsle/"
+  },
+  {
+    "id": 202,
+    "name": "Duotrigordle",
+    "description": "Solve 32 word grids with shared guesses.",
+    "url": "https://duotrigordle.com/"
+  },
+  {
+    "id": 203,
+    "name": "Lirdle",
+    "description": "Find the secret word despite a lie in every row.",
+    "url": "https://lirdle.com/"
+  },
+  {
+    "id": 204,
+    "name": "Survivle",
+    "description": "Avoid solving the word while following all clues.",
+    "url": "https://lazyguyy.github.io/survivle/"
+  },
+  {
+    "id": 205,
+    "name": "Vowelkit",
+    "description": "Deduce a five-letter word in six guesses.",
+    "url": "https://www.vowelkit.com/daily"
+  },
+  {
+    "id": 206,
+    "name": "Pimantle",
+    "description": "Find a secret word using a map of related guesses.",
+    "url": "https://semantle.pimanrul.es/"
+  },
+  {
+    "id": 208,
+    "name": "Movie Pyramid",
+    "description": "Fill a pyramid with films matching the clues.",
+    "url": "https://moviepyramid.io/"
+  },
+  {
+    "id": 210,
+    "name": "STRANDED",
+    "description": "Give unusual answers to help a stranded alien get home.",
+    "url": "https://stranded.run/"
+  },
+  {
+    "id": 211,
+    "name": "BeeHints Daily",
+    "description": "Make words containing the required central letter.",
+    "url": "https://www.beehints.com/play"
+  },
+  {
+    "id": 213,
+    "name": "Wordflower",
+    "description": "Build words from a flower-shaped set of letters.",
+    "url": "https://www.latimes.com/games/wordflower"
+  },
+  {
+    "id": 214,
+    "name": "Numle",
+    "description": "Guess a hidden five-digit number.",
+    "url": "https://martintale.com/numle/"
+  },
+  {
+    "id": 215,
+    "name": "Movie Reveal",
+    "description": "Guess a film using as few cast and production clues as possible.",
+    "url": "https://moviereveal.io/"
+  },
+  {
+    "id": 216,
+    "name": "ArrowGame",
+    "description": "Remove arrows in an order that leaves their paths clear.",
+    "url": "https://arrowgame.app/"
+  },
+  {
+    "id": 217,
+    "name": "Daily Train Puzzle",
+    "description": "Shunt train cars into a target order.",
+    "url": "https://griffinley.com/harold-miller/inglenook/"
+  },
+  {
+    "id": 218,
+    "name": "Grandma's Knitting",
+    "description": "Reveal a picture by following numerical knitting clues.",
+    "url": "https://lieofsight.com/knit"
+  },
+  {
+    "id": 219,
+    "name": "The Kid's Treasure Map",
+    "description": "Find buried treasure using neighbouring number clues.",
+    "url": "https://lieofsight.com/treasure"
+  },
+  {
+    "id": 220,
+    "name": "Lacey's Web",
+    "description": "Connect knots with the required number of threads.",
+    "url": "https://lieofsight.com/web"
+  },
+  {
+    "id": 221,
+    "name": "Regexle",
+    "description": "Fill a crossword whose clues are regular expressions.",
+    "url": "https://regexle.com/"
+  },
+  {
+    "id": 222,
+    "name": "Rex's Fetch",
+    "description": "Guide a dog to its ball while visiting every square.",
+    "url": "https://lieofsight.com/fetch"
+  },
+  {
+    "id": 223,
+    "name": "Zebra Puzzles",
+    "description": "Match people and attributes using logical clues.",
+    "url": "https://www.zebrapuzzles.com/"
+  },
+  {
+    "id": 224,
+    "name": "Mapcade",
+    "description": "Test your geography knowledge in daily map challenges.",
+    "url": "https://mapcade.app/"
+  },
+  {
+    "id": 225,
+    "name": "Statele",
+    "description": "Identify a US state from its silhouette.",
+    "url": "https://statele.teuteuf.fr/"
+  },
+  {
+    "id": 226,
+    "name": "Subwaydle",
+    "description": "Work out a New York subway trip from route clues.",
+    "url": "https://www.subwaydle.com/"
+  },
+  {
+    "id": 227,
+    "name": "World Flag Games",
+    "description": "Recognize countries from flags and map clues.",
+    "url": "https://worldflagmap.com/games/daily/"
+  },
+  {
+    "id": 229,
+    "name": "Yeardle",
+    "description": "Guess the year of historical events.",
+    "url": "https://histordle.com/yeardle/"
+  },
+  {
+    "id": 230,
+    "name": "Heardle Daily",
+    "description": "Recognize a song from its opening seconds.",
+    "url": "https://www.heardle.info/daily/"
+  },
+  {
+    "id": 231,
+    "name": "MeloGuessr",
+    "description": "Identify where songs originate using audio clues.",
+    "url": "https://meloguessr.com/"
+  },
+  {
+    "id": 232,
+    "name": "Perfect Pitch Puzzle",
+    "description": "Test your musical ear in a daily puzzle.",
+    "url": "https://www.perfectpitchpuzzle.com/"
+  },
+  {
+    "id": 233,
+    "name": "CineNerdle",
+    "description": "Solve a daily film-themed puzzle.",
+    "url": "https://www.cinenerdle.app/"
+  },
+  {
+    "id": 234,
+    "name": "Movie Grid",
+    "description": "Name films satisfying intersecting clues.",
+    "url": "https://moviegrid.io/"
+  },
+  {
+    "id": 235,
+    "name": "Daily Tens",
+    "description": "Name all ten entries on a daily ranked list.",
+    "url": "https://dailytens.com/"
+  },
+  {
+    "id": 236,
+    "name": "Daily Walkoff",
+    "description": "Test your baseball knowledge in a daily challenge.",
+    "url": "https://www.dailywalkoff.com/"
+  },
+  {
+    "id": 237,
+    "name": "MLB Pickle",
+    "description": "Guess the mystery baseball player.",
+    "url": "https://www.mlbpickle.com/"
+  },
+  {
+    "id": 238,
+    "name": "Balatrodle",
+    "description": "Identify a Joker from Balatro.",
+    "url": "https://www.balatrodle.com/"
+  },
+  {
+    "id": 239,
+    "name": "BLJdle",
+    "description": "Try a daily Super Mario 64 movement challenge.",
+    "url": "https://bljdle.com/"
+  },
+  {
+    "id": 240,
+    "name": "Isaaconnect",
+    "description": "Group related items from The Binding of Isaac.",
+    "url": "https://isaaconnect.com/"
+  },
+  {
+    "id": 241,
+    "name": "LoLdoku",
+    "description": "Fill a grid with League of Legends champions.",
+    "url": "https://www.loldoku.gg/"
+  },
+  {
+    "id": 242,
+    "name": "Seekade",
+    "description": "Find hidden words about video games.",
+    "url": "https://seekade.com/"
+  },
+  {
+    "id": 243,
+    "name": "Smashdle",
+    "description": "Identify characters and moves from Super Smash Bros.",
+    "url": "https://smashdle.net/"
+  },
+  {
+    "id": 244,
+    "name": "Squirdle",
+    "description": "Identify a Pokémon using comparison clues.",
+    "url": "https://squirdle.fireblend.com/daily.html"
+  },
+  {
+    "id": 245,
+    "name": "Stardewdle",
+    "description": "Solve daily clues about Stardew Valley.",
+    "url": "https://www.stardewdle.com/"
+  },
+  {
+    "id": 246,
+    "name": "FoodieGame",
+    "description": "Identify the origins of dishes around the world.",
+    "url": "https://www.foodiegame.org/"
+  },
+  {
+    "id": 247,
+    "name": "Mahjong Handle",
+    "description": "Deduce a mystery riichi mahjong hand.",
+    "url": "https://mahjong-handle.update.sh/"
+  },
+  {
+    "id": 248,
+    "name": "Pokle",
+    "description": "Reconstruct a poker board from hand results.",
+    "url": "https://poklegame.com/"
+  },
+  {
+    "id": 249,
+    "name": "Birdle",
+    "description": "Identify a mystery bird from photos and clues.",
+    "url": "https://www.play-birdle.com/world/"
+  },
+  {
+    "id": 250,
+    "name": "DOGDLE",
+    "description": "Guess the breeds of a shelter dog.",
+    "url": "https://dogdle.org/"
+  },
+  {
+    "id": 251,
+    "name": "Doggle",
+    "description": "Identify a dog breed from a picture.",
+    "url": "https://doggle.app/"
+  },
+  {
+    "id": 252,
+    "name": "Poopguessr",
+    "description": "Identify an animal from its droppings.",
+    "url": "https://poopguessr.com/"
+  },
+  {
+    "id": 253,
+    "name": "Cramdle",
+    "description": "Pack objects into the smallest space you can.",
+    "url": "https://cramdle.com/"
+  },
+  {
+    "id": 254,
+    "name": "Daydoku",
+    "description": "Fit pieces around the current date on a calendar.",
+    "url": "https://www.daydoku.com/"
+  },
+  {
+    "id": 255,
+    "name": "Flopcorn",
+    "description": "Name lesser-known films that fit the daily prompts.",
+    "url": "https://flopcorn.app/"
+  },
+  {
+    "id": 256,
+    "name": "FlashPopTiles",
+    "description": "Navigate a grid by changing only colour or shape at each step.",
+    "url": "https://flashpoptiles.com/en-US"
+  },
+  {
+    "id": 257,
+    "name": "Gerrymandle",
+    "description": "Draw electoral districts to favour a specified colour.",
+    "url": "https://gerrymandle.com/"
+  },
+  {
+    "id": 258,
+    "name": "Hidden Mirrors",
+    "description": "Use symmetry to reconstruct a target pattern.",
+    "url": "https://www.hidden-mirrors.com/"
+  },
+  {
+    "id": 259,
+    "name": "Wordey",
+    "description": "Name as many valid answers as possible to drive a golf ball farther.",
+    "url": "https://wordey.io/"
+  },
+  {
+    "id": 260,
+    "name": "Squigdle",
+    "description": "Turn a set of squiggles into a drawing.",
+    "url": "https://squigdle.com/"
+  },
+  {
+    "id": 262,
+    "name": "RNGdle",
+    "description": "Roll a number and score points for its patterns.",
+    "url": "https://www.rngdle.com/"
+  },
+  {
+    "id": 263,
+    "name": "fridgle",
+    "description": "Compose a message using the day's word magnets.",
+    "url": "https://fridgle.net/"
+  },
+  {
+    "id": 264,
+    "name": "SongSwipe",
+    "description": "Decide whether songs came out before or after a given year.",
+    "url": "https://play.songswipe.fun/"
+  },
+  {
+    "id": 265,
+    "name": "vocalstim",
+    "description": "Predict when the vocals start in a song.",
+    "url": "https://vocalstim.app/"
+  },
+  {
+    "id": 266,
+    "name": "Year To Beat",
+    "description": "Estimate the release years of music videos.",
+    "url": "https://yeartobeat.com/"
+  },
+  {
+    "id": 267,
+    "name": "Video Game Bandle",
+    "description": "Identify video game music from instrumental layers.",
+    "url": "https://www.vgbandle.app/"
+  },
+  {
+    "id": 268,
+    "name": "TuneGuessr",
+    "description": "Identify the country associated with a song.",
+    "url": "https://www.tuneguessr.net/"
+  },
+  {
+    "id": 269,
+    "name": "ReHeardle",
+    "description": "Identify a song from short audio clips.",
+    "url": "https://reheardle.com/"
   }
 ]
