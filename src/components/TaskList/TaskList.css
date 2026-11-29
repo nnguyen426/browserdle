@@ -1,12 +1,22 @@
+.task-list-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 0.25rem 0.75rem;
+  margin-bottom: 0.625rem;
+}
+
 .task-list-title {
-  margin: 0 0 0.75rem;
+  margin: 0;
   font-size: 1rem;
+  font-weight: 600;
 }
 
 .task-list-items {
   display: flex;
   flex-direction: column;
-  gap: 0.75rem;
+  gap: 0.5rem;
   margin: 0;
   padding: 0;
   list-style: none;
@@ -14,22 +24,75 @@
 
 .task-list-item {
   display: flex;
-  align-items: flex-start;
+  align-items: center;
   gap: 0.75rem;
+  padding: 0.625rem 0.75rem;
+  background-color: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  transition: background-color 150ms ease,
+    border-color 150ms ease;
+}
+
+.task-list-item:has(input:checked) {
+  background-color: var(--color-success-surface);
+  border-color: var(--color-success);
 }
 
 .task-list-label {
   display: flex;
   flex: 1;
   min-width: 0;
-  align-items: flex-start;
+  align-items: center;
   gap: 0.75rem;
   cursor: pointer;
 }
 
-.task-list-label input {
+.task-list-checkbox {
+  position: relative;
   flex-shrink: 0;
-  margin: 0.25rem 0 0;
+  display: grid;
+  place-items: center;
+  width: 1.25rem;
+  height: 1.25rem;
+}
+
+.task-list-checkbox input {
+  position: absolute;
+  inset: 0;
+  z-index: 2;
+  width: 100%;
+  height: 100%;
+  margin: 0;
+  opacity: 0;
+  cursor: inherit;
+}
+
+.task-list-checkbox-visual {
+  position: relative;
+  z-index: 1;
+  display: grid;
+  place-items: center;
+  width: 100%;
+  height: 100%;
+  background-color: var(--color-background);
+  border: 1.5px solid var(--color-text-muted);
+  border-radius: 0.25rem;
+  pointer-events: none;
+  transition: background-color 150ms ease,
+    border-color 150ms ease;
+}
+
+.task-list-checkbox input:checked
+  + .task-list-checkbox-visual {
+  background-color: var(--color-success);
+  border-color: var(--color-success);
+}
+
+.task-list-checkbox input:focus-visible
+  + .task-list-checkbox-visual {
+  outline: 2px solid var(--color-accent);
+  outline-offset: 2px;
 }
 
 .task-list-label:has(input:disabled) {
@@ -39,22 +102,147 @@
 .task-list-details {
   display: flex;
   flex-direction: column;
-  gap: 0.25rem;
+  gap: 0.125rem;
   overflow-wrap: anywhere;
 }
 
 .task-list-name {
+  font-size: 0.875rem;
   font-weight: 600;
 }
 
 .task-list-description {
-  font-size: 0.875rem;
+  font-size: 0.75rem;
+  line-height: 1.4;
   color: var(--color-text-muted);
 }
 
 .task-list-link {
   flex-shrink: 0;
-  font-size: 0.875rem;
-  font-weight: 600;
+  padding: 0.375rem 0.75rem;
+  background-color: var(--color-background);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-sm);
   color: var(--color-accent);
+  font-size: 0.75rem;
+  font-weight: 600;
+  text-decoration: none;
+  transition: background-color 150ms ease,
+    border-color 150ms ease;
+}
+
+.task-list-link:hover {
+  background-color: var(--color-surface);
+  border-color: var(--color-accent);
+}
+
+.task-list-checkbox-visual svg {
+  width: 1rem;
+  height: 1rem;
+}
+
+.task-list-checkbox-visual path {
+  fill: none;
+  stroke: #ffffff;
+  stroke-width: 2.8;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-dasharray: 1;
+  stroke-dashoffset: 1;
+}
+
+.task-list-checkbox input:checked
+  + .task-list-checkbox-visual path {
+  stroke-dashoffset: 0;
+}
+
+.task-list-checkbox::after {
+  content: '';
+  position: absolute;
+  inset: -1px;
+  border: 2px solid var(--color-success);
+  border-radius: 50%;
+  opacity: 0;
+  pointer-events: none;
+}
+
+.task-list-checkbox.is-animated input:checked
+  + .task-list-checkbox-visual {
+  animation: checkbox-pop 320ms ease both;
+}
+
+.task-list-checkbox.is-animated input:checked
+  + .task-list-checkbox-visual path {
+  animation: checkbox-draw 280ms ease-out both;
+}
+
+.task-list-checkbox.is-animated:has(input:checked)::after {
+  animation: checkbox-ripple 500ms ease-out both;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .task-list-item,
+  .task-list-link,
+  .task-list-checkbox-visual {
+    transition: none;
+  }
+
+  .task-list-checkbox.is-animated input:checked
+    + .task-list-checkbox-visual,
+  .task-list-checkbox.is-animated input:checked
+    + .task-list-checkbox-visual path,
+  .task-list-checkbox.is-animated:has(input:checked)::after {
+    animation: none;
+  }
+}
+
+@keyframes checkbox-pop {
+  0% {
+    transform: scale(0.85);
+  }
+
+  40% {
+    transform: scale(1.3);
+  }
+
+  75% {
+    transform: scale(0.96);
+  }
+
+  100% {
+    transform: scale(1);
+  }
+}
+
+@keyframes checkbox-draw {
+  from {
+    stroke-dashoffset: 1;
+  }
+
+  to {
+    stroke-dashoffset: 0;
+  }
+}
+
+@keyframes checkbox-ripple {
+  from {
+    transform: scale(0.8);
+    opacity: 0.6;
+  }
+
+  to {
+    transform: scale(2.8);
+    opacity: 0;
+  }
+}
+
+@media (forced-colors: active) {
+  .task-list-checkbox input {
+    opacity: 1;
+  }
+
+  .task-list-checkbox-visual,
+  .task-list-checkbox::after {
+    display: none;
+  }
 }

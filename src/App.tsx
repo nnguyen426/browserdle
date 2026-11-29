@@ -1,4 +1,3 @@
-import Countdown from './components/Countdown/Countdown'
 import DailyProgress from './components/DailyProgress/DailyProgress'
 import StreakCounter from './components/StreakCounter/StreakCounter'
 import TaskList from './components/TaskList/TaskList'
@@ -73,6 +72,7 @@ function App() {
         completedTaskIds={completedTaskIds}
         onTaskToggle={toggleTask}
         disabled={isSaving}
+        currentTime={currentTime}
       />
 
       {storageError && (
@@ -89,8 +89,6 @@ function App() {
         currentStreak={currentStreak}
         bestStreak={bestStreak}
       />
-
-      <Countdown currentTime={currentTime} />
     </main>
   )
 }

@@ -13,22 +13,32 @@ function DailyProgress({
 }: DailyProgressProps) {
   const progressCount = Math.min(completedCount, requiredCount)
   const isDayComplete = completedCount >= requiredCount
+  const remainingCount = requiredCount - progressCount
+  const progressPercentage = (progressCount / requiredCount) * 100
 
   return (
     <section className="daily-progress">
       <div className="daily-progress-header">
-        <h2 className="daily-progress-title">Daily progress</h2>
-        <span>
+        <h2 className="daily-progress-title">Daily Progress</h2>
+
+        <span className="daily-progress-count">
           {progressCount} / {requiredCount}
         </span>
       </div>
 
-      <progress
+      <div
         className="daily-progress-bar"
-        value={progressCount}
-        max={requiredCount}
+        role="progressbar"
         aria-label="Daily completion progress"
-      />
+        aria-valuenow={progressCount}
+        aria-valuemin={0}
+        aria-valuemax={requiredCount}
+      >
+        <div
+          className={`daily-progress-fill${isDayComplete ? ' is-complete' : ''}`}
+          style={{ width: `${progressPercentage}%` }}
+        />
+      </div>
 
       <p
         className={`daily-progress-message${isDayComplete ? ' is-complete' : ''}`}
@@ -36,7 +46,9 @@ function DailyProgress({
       >
         {isDayComplete
           ? 'Daily challenge completed!'
-          : `Complete any ${requiredCount} of the ${totalCount} tasks.`}
+          : completedCount === 0
+            ? `Complete any ${requiredCount} of the ${totalCount} games.`
+            : `Complete ${remainingCount} more ${remainingCount === 1 ? 'game' : 'games'} to finish today's challenge.`}
       </p>
     </section>
   )

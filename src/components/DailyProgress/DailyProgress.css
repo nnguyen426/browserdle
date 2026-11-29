@@ -13,17 +13,45 @@
 .daily-progress-title {
   margin: 0;
   font-size: 1rem;
+  font-weight: 600;
+}
+
+.daily-progress-count {
+  font-size: 0.875rem;
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+  color: var(--color-text-muted);
 }
 
 .daily-progress-bar {
   width: 100%;
   height: 0.5rem;
-  accent-color: var(--color-accent);
+  overflow: hidden;
+  background-color: var(--color-border);
+  border-radius: 999px;
+}
+
+.daily-progress-fill {
+  height: 100%;
+  background-color: var(--color-accent);
+  border-radius: 999px;
+  transition: width 400ms ease-out,
+    background-color 300ms ease;
+}
+
+.daily-progress-fill.is-complete {
+  background-color: var(--color-success);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .daily-progress-fill {
+    transition: none;
+  }
 }
 
 .daily-progress-message {
   margin: 0;
-  font-size: 0.875rem;
+  font-size: 0.75rem;
   color: var(--color-text-muted);
   text-align: center;
 }

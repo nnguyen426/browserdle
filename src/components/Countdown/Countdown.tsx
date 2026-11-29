@@ -13,10 +13,10 @@ function Countdown({ currentTime }: CountdownProps) {
   const formattedTime = formatCountdown(remainingTime)
 
   return (
-    <footer className="countdown">
-      New tasks in{' '}
+    <span className="countdown">
+      New games in{' '}
       <span className="countdown-time">{formattedTime}</span>
-    </footer>
+    </span>
   )
 }
 

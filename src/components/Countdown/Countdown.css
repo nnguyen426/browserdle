@@ -1,9 +1,7 @@
 .countdown {
-  padding-top: 0.75rem;
-  border-top: 1px solid var(--color-border);
-  text-align: center;
   font-size: 0.75rem;
   color: var(--color-text-muted);
+  white-space: nowrap;
 }
 
 .countdown-time {
