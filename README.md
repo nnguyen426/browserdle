@@ -1,75 +1,71 @@
-# React + TypeScript + Vite
+# Browserdle
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+**The daily game of daily games.**
 
-Currently, two official plugins are available:
+Browserdle is a browser extension that allows users to discover and play new daily browser games. Every day, four games are selected from a library of over 200 games. Complete any three to maintain a daily streak.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Technologies
 
-## React Compiler
+- React
+- TypeScript
+- Vite
+- CSS
+- WebExtensions API
+- webextension-polyfill
+- ESLint
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+### Prerequisites
 
-## Expanding the ESLint configuration
+- Node.js 22.20.0 or later within the supported Node.js versions
+- npm
 
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
+### Installation
 
-```js
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-
-      // Remove tseslint.configs.recommended and replace with this
-      tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      tseslint.configs.stylisticTypeChecked,
-
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-
+```bash
+npm install
 ```
 
-You can also install [eslint-plugin-react-x](https://npmx.dev/package/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://npmx.dev/package/eslint-plugin-react-dom) for React-specific lint rules:
+### Start the development server
 
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
-
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-
+```bash
+npm run dev
 ```
+
+### Create a production build
+
+```bash
+npm run build
+```
+
+The production build is generated in the `dist/` directory.
+
+### Load the extension in Chrome
+
+1. Navigate to `chrome://extensions`.
+2. Enable Developer mode.
+3. Select Load unpacked.
+4. Select the `dist/` directory.
+
+### Load the extension in Firefox
+
+1. Navigate to `about:debugging#/runtime/this-firefox`.
+2. Select Load Temporary Add-on.
+3. Select `manifest.json` inside the `dist/` directory.
+
+## Privacy
+
+Browserdle stores game completion history and streak information locally in the user's browser. It does not require an account, collect analytics, or transmit user progress to an external server.
+
+Browserdle links to independently operated websites, which are subject to their respective privacy policies.
+
+## AI-Assisted Development
+
+Browserdle was developed with extensive assistance from generative AI tools for implementation, interface design, artwork, research, and troubleshooting.
+
+Project requirements, design decisions, feature selection, integration, and manual testing were directed by the developer.
+
+## Acknowledgements
+
+The game library was initially compiled using the Awesome Daily Minigames project and expanded through additional research.
+
+All featured games belong to their respective creators. Browserdle is an independent project and is not affiliated with the developers of the featured games.
