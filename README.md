@@ -4,6 +4,18 @@
 
 Browserdle is a browser extension that allows users to discover and play new daily browser games. Every day, four games are selected from a library of over 200 games. Complete any three to maintain a daily streak.
 
+![Browserdle extension popup](screenshots/browserdle.png)
+
+## Features
+
+- Four daily games selected from a curated library of over 240 games.
+- Complete any three games to maintain a daily streak.
+- Streak tracking
+- Resets at local midnight.
+- Persistent local progress tracking.
+- Share daily progress with friends.
+- No account or backend server required.
+
 ## Technologies
 
 - React
@@ -22,7 +34,7 @@ Browserdle is a browser extension that allows users to discover and play new dai
 ### Installation
 
 ```bash
-npm install
+npm ci
 ```
 
 ### Start the development server
@@ -51,6 +63,32 @@ The production build is generated in the `dist/` directory.
 1. Navigate to `about:debugging#/runtime/this-firefox`.
 2. Select Load Temporary Add-on.
 3. Select `manifest.json` inside the `dist/` directory.
+
+### Code linting
+
+```bash
+npm run lint
+```
+
+### Game library verification
+
+```bash
+npm run verify:games
+```
+
+The verification script checks the game library for invalid entries, duplicates, malformed URLs, HTTP errors, and redirects.
+
+Offline structural validation can be performed using:
+
+```bash
+npm run verify:games -- --offline
+```
+
+## License
+
+Browserdle is released under The Unlicense. You are free to use, modify, and distribute the project's original code for any purpose.
+
+Third-party dependencies remain subject to their respective licenses.
 
 ## Privacy
 
