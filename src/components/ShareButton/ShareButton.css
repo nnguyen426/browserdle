@@ -1,0 +1,38 @@
+.share-button {
+  padding: 0.375rem 0.75rem;
+  background-color: var(--color-background);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-sm);
+  color: var(--color-accent);
+  font-size: 0.75rem;
+  font-weight: 600;
+  cursor: pointer;
+  white-space: nowrap;
+  min-width: 7rem;
+  transition:
+    background-color 150ms ease,
+    border-color 150ms ease,
+    color 150ms ease;
+}
+
+.share-button:hover {
+  background-color: var(--color-surface);
+  border-color: var(--color-accent);
+}
+
+.share-button.is-copied {
+  color: var(--color-success);
+  border-color: var(--color-success);
+  background-color: var(--color-success-surface);
+}
+
+.share-button.is-error {
+  color: var(--color-error);
+  border-color: var(--color-error);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .share-button {
+    transition: none;
+  }
+}

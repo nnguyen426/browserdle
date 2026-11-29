@@ -2,6 +2,7 @@ import { useMemo } from 'react'
 import DailyProgress from './components/DailyProgress/DailyProgress'
 import StreakCounter from './components/StreakCounter/StreakCounter'
 import TaskList from './components/TaskList/TaskList'
+import ShareButton from './components/ShareButton/ShareButton'
 import { useCurrentTime } from './hooks/useCurrentTime'
 import { useDailyProgress } from './hooks/useDailyProgress'
 import { getLocalDateKey } from './utils/dates'
@@ -105,15 +106,24 @@ function App() {
       />
 
       <footer className="app-footer">
-        <span>Enjoying Browserdle?</span>{' '}
-        <a
-          className="app-support-link"
-          href="https://ko-fi.com/gogglescat"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Support me on Ko-fi
-        </a>
+        <ShareButton
+          date={today}
+          games={dailyGames}
+          completedTaskIds={completedTaskIds}
+          currentStreak={currentStreak}
+        />
+
+        <span>
+          Enjoying Browserdle?{' '}
+          <a
+            className="app-support-link"
+            href="https://ko-fi.com/gogglescat"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            Support me on Ko-fi
+          </a>
+        </span>
       </footer>
     </main>
   )

@@ -41,10 +41,13 @@
 }
 
 .app-footer {
-  margin: 1rem;
-  text-align: center;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
   font-size: 0.75rem;
   color: var(--color-text-muted);
+  text-align: center;
 }
 
 .app-support-link {
