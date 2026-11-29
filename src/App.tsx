@@ -99,7 +99,7 @@ function App() {
       />
 
       <footer className="app-footer">
-        <span>☕ Enjoying Browserdle?</span>{' '}
+        <span>Enjoying Browserdle?</span>{' '}
         <a
           className="app-support-link"
           href="https://ko-fi.com/gogglescat"
