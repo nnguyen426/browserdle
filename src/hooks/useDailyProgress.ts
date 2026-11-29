@@ -1,19 +1,26 @@
-import { useEffect, useState } from 'react'
+import { useEffect, useRef, useState } from 'react'
 import {
   loadProgressHistory,
-  saveProgressHistory,
+  saveDailyProgress,
 } from '../services/progressStorage'
 import { getLocalDateKey } from '../utils/dates'
 import type { ProgressHistory } from '../services/progressStorage'
+import type { DailyGame } from '../types/dailyGame'
 
 export function useDailyProgress(
   today: string,
   requiredTaskCount: number,
+  generatedGames: readonly DailyGame[],
 ) {
   const [progressHistory, setProgressHistory] =
     useState<ProgressHistory | null>(null)
-  const [storageError, setStorageError] = useState<string | null>(null)
+
+  const [storageError, setStorageError] =
+    useState<string | null>(null)
+
   const [isSaving, setIsSaving] = useState(false)
+
+  const saveInProgress = useRef(false)
 
   useEffect(() => {
     let ignore = false
@@ -37,17 +44,25 @@ export function useDailyProgress(
     }
   }, [])
 
-  const completedTaskIds = progressHistory?.[today] ?? []
+  const todayProgress = progressHistory?.[today]
+
+  const dailyGames = todayProgress?.games ?? generatedGames
+
+  const completedTaskIds = todayProgress?.completedTaskIds ?? []
   const completedCount = completedTaskIds.length
+
   const isLoading = progressHistory === null && storageError === null
   const isReady = progressHistory !== null
 
   const completedDates = Object.entries(progressHistory ?? {})
-    .filter(([, ids]) => ids.length >= requiredTaskCount)
+    .filter(
+      ([, progress]) =>
+        progress.completedTaskIds.length >= requiredTaskCount,
+    )
     .map(([date]) => date)
 
   async function toggleTask(taskId: number) {
-    if (progressHistory === null || isSaving) {
+    if (progressHistory === null || saveInProgress.current) {
       return
     }
 
@@ -55,30 +70,45 @@ export function useDailyProgress(
       return
     }
 
+    if (!dailyGames.some(game => game.id === taskId)) {
+      return
+    }
+
     const nextCompletedIds = completedTaskIds.includes(taskId)
       ? completedTaskIds.filter(id => id !== taskId)
       : [...completedTaskIds, taskId]
 
-    const nextHistory = {
-      ...progressHistory,
-      [today]: nextCompletedIds,
+    const nextProgress = {
+      games: dailyGames,
+      completedTaskIds: nextCompletedIds,
     }
 
+    saveInProgress.current = true
     setIsSaving(true)
     setStorageError(null)
 
     try {
-      await saveProgressHistory(nextHistory)
-      setProgressHistory(nextHistory)
+      await saveDailyProgress(today, nextProgress)
+
+      setProgressHistory(history =>
+        history === null
+          ? history
+          : {
+              ...history,
+              [today]: nextProgress,
+            },
+      )
     } catch (error) {
       console.error(error)
       setStorageError('Unable to save your progress.')
     } finally {
+      saveInProgress.current = false
       setIsSaving(false)
     }
   }
 
   return {
+    dailyGames,
     completedTaskIds,
     completedCount,
     completedDates,

@@ -1,0 +1,1202 @@
+[
+  {
+    "id": 1,
+    "name": "Actorle",
+    "description": "Identify an actor from partially hidden film titles.",
+    "url": "https://actorle.com/"
+  },
+  {
+    "id": 2,
+    "name": "Alembic",
+    "description": "Combine elements to create a target substance.",
+    "url": "https://goblinarcade.com/play/alembic"
+  },
+  {
+    "id": 3,
+    "name": "Angle",
+    "description": "Estimate an angle in degrees.",
+    "url": "https://angle.wtf/"
+  },
+  {
+    "id": 4,
+    "name": "Antiwordle",
+    "description": "Avoid guessing the secret word for as long as possible.",
+    "url": "https://www.antiwordle.com/"
+  },
+  {
+    "id": 5,
+    "name": "Artle",
+    "description": "Identify an artist from their works.",
+    "url": "https://www.nga.gov/artle.html"
+  },
+  {
+    "id": 6,
+    "name": "Balance Grid",
+    "description": "Fill a grid with balanced arrangements of two symbols.",
+    "url": "https://playbalancegrid.com/daily/"
+  },
+  {
+    "id": 7,
+    "name": "Ballometry",
+    "description": "Predict missing sections of sports statistics charts.",
+    "url": "https://www.ballometry.com/"
+  },
+  {
+    "id": 8,
+    "name": "Ballpark",
+    "description": "Estimate numerical answers using ranges.",
+    "url": "https://ballparkdaily.com/"
+  },
+  {
+    "id": 9,
+    "name": "Bandle",
+    "description": "Identify a song as its instrumental layers are added.",
+    "url": "https://bandle.app/"
+  },
+  {
+    "id": 10,
+    "name": "Bigger vs",
+    "description": "Estimate the relative sizes of real objects.",
+    "url": "https://biggervs.com/"
+  },
+  {
+    "id": 11,
+    "name": "Birdie Game",
+    "description": "Identify a bird from photographs and clues.",
+    "url": "https://birdiegame.net/"
+  },
+  {
+    "id": 12,
+    "name": "Blind Corners",
+    "description": "Deduce hidden mirrors from reflected beams.",
+    "url": "https://arkai.win/games/blind-corners/"
+  },
+  {
+    "id": 13,
+    "name": "Blossom",
+    "description": "Make words using letters arranged as petals.",
+    "url": "https://www.merriam-webster.com/games/blossom-word-game"
+  },
+  {
+    "id": 14,
+    "name": "Box Office Game",
+    "description": "Name the top films from a historical box office chart.",
+    "url": "https://boxofficega.me/"
+  },
+  {
+    "id": 15,
+    "name": "Bracket City",
+    "description": "Solve nested clues to uncover a sentence.",
+    "url": "https://www.theatlantic.com/games/bracket-city/"
+  },
+  {
+    "id": 16,
+    "name": "Campsite",
+    "description": "Place tents beside trees while satisfying grid clues.",
+    "url": "https://campsite.daily-game.page/"
+  },
+  {
+    "id": 17,
+    "name": "Cardle",
+    "description": "Identify a car from progressively revealed photographs.",
+    "url": "https://cardledaily.com/"
+  },
+  {
+    "id": 18,
+    "name": "Cell Tower",
+    "description": "Assemble words in an interlocking tower.",
+    "url": "https://www.andrewt.net/puzzles/cell-tower"
+  },
+  {
+    "id": 19,
+    "name": "Cemantle",
+    "description": "Find a secret word through semantic similarity.",
+    "url": "https://cemantle.certitudes.org/"
+  },
+  {
+    "id": 20,
+    "name": "Chartered",
+    "description": "Locate historical events on a map and estimate their dates.",
+    "url": "https://playchartered.com/"
+  },
+  {
+    "id": 21,
+    "name": "Chemdle",
+    "description": "Deduce a mystery chemical compound.",
+    "url": "https://www.chemdle.com/"
+  },
+  {
+    "id": 22,
+    "name": "Chess.com Daily Puzzle",
+    "description": "Find a tactical solution in a chess position.",
+    "url": "https://www.chess.com/daily-chess-puzzle"
+  },
+  {
+    "id": 23,
+    "name": "Chessguessr",
+    "description": "Predict the moves played in a chess game.",
+    "url": "https://www.chessguessr.com/"
+  },
+  {
+    "id": 24,
+    "name": "Chessle",
+    "description": "Deduce a chess opening from move feedback.",
+    "url": "https://jackli.gg/chessle/"
+  },
+  {
+    "id": 25,
+    "name": "Chroma",
+    "description": "Recreate a target colour by mixing colours.",
+    "url": "https://robson.plus/chroma"
+  },
+  {
+    "id": 26,
+    "name": "Chrono",
+    "description": "Arrange historical events in chronological order.",
+    "url": "https://chrono.quest/"
+  },
+  {
+    "id": 27,
+    "name": "Chronophoto",
+    "description": "Estimate the years of historical photographs.",
+    "url": "https://www.chronophoto.app/"
+  },
+  {
+    "id": 28,
+    "name": "Cinematrix",
+    "description": "Fill a movie grid using intersecting clues.",
+    "url": "https://www.vulture.com/article/daily-movie-grid-trivia-game-cinematrix.html"
+  },
+  {
+    "id": 29,
+    "name": "Clocked",
+    "description": "Answer general knowledge questions against a timer.",
+    "url": "https://playclocked.com/"
+  },
+  {
+    "id": 30,
+    "name": "ClueRoll",
+    "description": "Solve a connecting word and arrange letter cubes.",
+    "url": "https://clueroll.com/"
+  },
+  {
+    "id": 31,
+    "name": "Clues by Sam",
+    "description": "Use clues to solve a logic grid.",
+    "url": "https://cluesbysam.com/"
+  },
+  {
+    "id": 32,
+    "name": "Codenames Daily",
+    "description": "Identify words related to supplied clues.",
+    "url": "https://codenames.game/daily/en"
+  },
+  {
+    "id": 33,
+    "name": "Colorecall",
+    "description": "Recall colours and shapes from memory.",
+    "url": "https://www.colorecall.com/"
+  },
+  {
+    "id": 34,
+    "name": "Colorfle",
+    "description": "Blend colours to match a target.",
+    "url": "https://colorfle.com/"
+  },
+  {
+    "id": 35,
+    "name": "Combinations",
+    "description": "Find a word that pairs with the given words.",
+    "url": "https://combinations.org/"
+  },
+  {
+    "id": 36,
+    "name": "Conexo",
+    "description": "Group related words into sets.",
+    "url": "https://conexo.ws/en"
+  },
+  {
+    "id": 37,
+    "name": "Connections",
+    "description": "Sort sixteen words into four related groups.",
+    "url": "https://www.nytimes.com/games/connections"
+  },
+  {
+    "id": 38,
+    "name": "Contexto",
+    "description": "Find a secret word using rankings of semantic closeness.",
+    "url": "https://contexto.me/"
+  },
+  {
+    "id": 39,
+    "name": "Costcodle",
+    "description": "Estimate the price of a Costco item.",
+    "url": "https://costcodle.com/"
+  },
+  {
+    "id": 40,
+    "name": "Countryle",
+    "description": "Identify a country using geographical attributes.",
+    "url": "https://www.countryle.com/"
+  },
+  {
+    "id": 41,
+    "name": "Cropple",
+    "description": "Recognize a photograph from a small crop.",
+    "url": "https://cropple.app/"
+  },
+  {
+    "id": 42,
+    "name": "Crosstune",
+    "description": "Solve crossword clues made from music clips.",
+    "url": "https://crosstune.io/"
+  },
+  {
+    "id": 43,
+    "name": "Crosswordle",
+    "description": "Reconstruct a completed word guessing grid.",
+    "url": "https://crosswordle.com/"
+  },
+  {
+    "id": 44,
+    "name": "Daily Akari",
+    "description": "Place light bulbs to illuminate a grid.",
+    "url": "https://dailyakari.com/"
+  },
+  {
+    "id": 45,
+    "name": "Daily Dozen Trivia",
+    "description": "Answer a set of daily trivia questions.",
+    "url": "https://dailydozentrivia.com/"
+  },
+  {
+    "id": 46,
+    "name": "DayBrix",
+    "description": "Clear a daily brick-breaking board.",
+    "url": "https://vole.wtf/daybrix"
+  },
+  {
+    "id": 47,
+    "name": "Decrypticle",
+    "description": "Use numerical clues to identify a hidden word.",
+    "url": "https://decrypticle.com/"
+  },
+  {
+    "id": 48,
+    "name": "Domino Fit",
+    "description": "Fit dominoes into a numbered grid.",
+    "url": "https://dominofit.isotropic.us/"
+  },
+  {
+    "id": 49,
+    "name": "Dordle",
+    "description": "Solve two hidden words simultaneously.",
+    "url": "https://zaratustra.itch.io/dordle"
+  },
+  {
+    "id": 50,
+    "name": "Double Cross",
+    "description": "Fit answers into a crossword using paired clues.",
+    "url": "https://everhall.ca/"
+  },
+  {
+    "id": 51,
+    "name": "DrawShapes",
+    "description": "Reproduce shapes from memory.",
+    "url": "https://drawshapes.io/"
+  },
+  {
+    "id": 52,
+    "name": "Dungleon",
+    "description": "Solve a daily dungeon-themed puzzle.",
+    "url": "https://www.dungleon.com/"
+  },
+  {
+    "id": 53,
+    "name": "Dusty's Rounds",
+    "description": "Program a repeating route for a robot vacuum.",
+    "url": "https://lieofsight.com/dusty"
+  },
+  {
+    "id": 54,
+    "name": "Echo Chess",
+    "description": "Capture pieces and change form to solve a chess puzzle.",
+    "url": "https://echochess.com/"
+  },
+  {
+    "id": 55,
+    "name": "Elemingle",
+    "description": "Identify a chemical element from its properties.",
+    "url": "https://elemingle.com/"
+  },
+  {
+    "id": 56,
+    "name": "Elided",
+    "description": "Find a long word by selecting letters in order.",
+    "url": "https://elided.app/"
+  },
+  {
+    "id": 57,
+    "name": "Emoji Flicks",
+    "description": "Identify a film from emoji hints.",
+    "url": "https://simplegamestoday.com/emoji-flicks/"
+  },
+  {
+    "id": 58,
+    "name": "Factle",
+    "description": "Guess the entries of a ranked list.",
+    "url": "https://frontofficesports.com/trivia/factle"
+  },
+  {
+    "id": 59,
+    "name": "Fibble",
+    "description": "Find a hidden word despite misleading feedback.",
+    "url": "https://fibble.xyz/"
+  },
+  {
+    "id": 60,
+    "name": "Fibs' Laser Chase",
+    "description": "Rotate mirrors to direct a laser towards a cat.",
+    "url": "https://lieofsight.com/laser"
+  },
+  {
+    "id": 61,
+    "name": "Figure",
+    "description": "Clear a colour grid within a limited number of moves.",
+    "url": "https://figure.game/"
+  },
+  {
+    "id": 62,
+    "name": "FilmLink",
+    "description": "Connect films through their cast and crew.",
+    "url": "https://filmlink.io/"
+  },
+  {
+    "id": 63,
+    "name": "Flagle",
+    "description": "Identify a flag as more of it is revealed.",
+    "url": "https://www.flagle.io/"
+  },
+  {
+    "id": 64,
+    "name": "Flickle",
+    "description": "Identify a film from short video clips.",
+    "url": "https://flickle.app/"
+  },
+  {
+    "id": 65,
+    "name": "Floored",
+    "description": "Find items at specified positions on ranked lists.",
+    "url": "https://playfloored.com/"
+  },
+  {
+    "id": 66,
+    "name": "FoodGuessr",
+    "description": "Identify the countries associated with dishes.",
+    "url": "https://www.foodguessr.com/"
+  },
+  {
+    "id": 67,
+    "name": "Framed",
+    "description": "Identify a movie from still images.",
+    "url": "https://framed.wtf/"
+  },
+  {
+    "id": 68,
+    "name": "Gamedle",
+    "description": "Identify video games using visual and textual clues.",
+    "url": "https://www.gamedle.wtf/"
+  },
+  {
+    "id": 69,
+    "name": "Gaps",
+    "description": "Complete missing words in a film quotation.",
+    "url": "https://gaps.wtf/"
+  },
+  {
+    "id": 70,
+    "name": "GeoGrid",
+    "description": "Name countries that satisfy intersecting criteria.",
+    "url": "https://www.geogridgame.com/"
+  },
+  {
+    "id": 71,
+    "name": "Geonections",
+    "description": "Group geographical terms into related sets.",
+    "url": "https://geonections.com/"
+  },
+  {
+    "id": 72,
+    "name": "Globle",
+    "description": "Find a mystery country using proximity clues.",
+    "url": "https://globle-game.com/"
+  },
+  {
+    "id": 73,
+    "name": "Globle Capitals",
+    "description": "Locate a mystery capital city using distance hints.",
+    "url": "https://globle-capitals.com/"
+  },
+  {
+    "id": 74,
+    "name": "Goblin Maze",
+    "description": "Collect a key and escape a maze efficiently.",
+    "url": "https://goblinarcade.com/play/goblin-maze"
+  },
+  {
+    "id": 75,
+    "name": "Guess The Audio",
+    "description": "Identify a track from short audio snippets.",
+    "url": "https://guesstheaudio.com/"
+  },
+  {
+    "id": 76,
+    "name": "Guess The House",
+    "description": "Estimate the selling price of a property.",
+    "url": "https://guessthe.house/"
+  },
+  {
+    "id": 77,
+    "name": "Guess The Logo",
+    "description": "Recognize a brand from a partly hidden logo.",
+    "url": "https://guessthelogo.wtf/"
+  },
+  {
+    "id": 78,
+    "name": "GuessCrowd",
+    "description": "Predict the most common responses to survey questions.",
+    "url": "https://guesscrowd.com/"
+  },
+  {
+    "id": 79,
+    "name": "GuessThe.Game",
+    "description": "Identify a video game from screenshots.",
+    "url": "https://guessthe.game/"
+  },
+  {
+    "id": 80,
+    "name": "Harmonies",
+    "description": "Group musicians and songs by shared connections.",
+    "url": "https://harmonies.io/"
+  },
+  {
+    "id": 81,
+    "name": "Hexcodle",
+    "description": "Guess the hexadecimal code of a colour.",
+    "url": "https://www.hexcodle.com/"
+  },
+  {
+    "id": 82,
+    "name": "HoopGrids",
+    "description": "Fill a basketball player grid.",
+    "url": "https://www.hoopgrids.com/"
+  },
+  {
+    "id": 83,
+    "name": "How Far Off",
+    "description": "Estimate numerical facts about US cities.",
+    "url": "https://griffinley.com/margaret-brown/how-far-off.html"
+  },
+  {
+    "id": 84,
+    "name": "HowLongToBeat Daily",
+    "description": "Identify games using playtime and other clues.",
+    "url": "https://howlongtobeat.com/play"
+  },
+  {
+    "id": 85,
+    "name": "Immaculate Footy",
+    "description": "Fill a grid with qualifying football players.",
+    "url": "https://www.sports-reference.com/immaculate-footy/"
+  },
+  {
+    "id": 86,
+    "name": "Immaculate Grid",
+    "description": "Name athletes that satisfy the row and column criteria.",
+    "url": "https://www.sports-reference.com/immaculate-grid/"
+  },
+  {
+    "id": 87,
+    "name": "Ink Side Down",
+    "description": "Roll an inked cube to print the correct squares.",
+    "url": "https://arkai.win/games/ink-side-down/"
+  },
+  {
+    "id": 88,
+    "name": "Jigsy",
+    "description": "Assemble a daily jigsaw puzzle.",
+    "url": "https://jigsy.app/"
+  },
+  {
+    "id": 89,
+    "name": "Jumblie",
+    "description": "Find themed words in a shared collection of letters.",
+    "url": "https://jumblie.com/"
+  },
+  {
+    "id": 90,
+    "name": "Juxtastat",
+    "description": "Compare statistics for real-world locations.",
+    "url": "https://urbanstats.org/quiz.html"
+  },
+  {
+    "id": 91,
+    "name": "Kinda Hard Golf",
+    "description": "Complete a physics-based golf challenge.",
+    "url": "https://kindahardgolf.com/"
+  },
+  {
+    "id": 92,
+    "name": "Kinship",
+    "description": "Identify the word shared by four clues.",
+    "url": "https://playkinship.com/"
+  },
+  {
+    "id": 93,
+    "name": "Krillion",
+    "description": "Give uncommon correct answers to trivia prompts.",
+    "url": "https://krillion.io/"
+  },
+  {
+    "id": 94,
+    "name": "LA Times Mini Crossword",
+    "description": "Solve a compact crossword.",
+    "url": "https://www.latimes.com/games/mini-crossword"
+  },
+  {
+    "id": 95,
+    "name": "Letterboxdle",
+    "description": "Identify a film using Letterboxd clues.",
+    "url": "https://letterboxdle.net/"
+  },
+  {
+    "id": 96,
+    "name": "Lex Mini Crossword",
+    "description": "Complete a small crossword puzzle.",
+    "url": "https://lex.games/mini/"
+  },
+  {
+    "id": 97,
+    "name": "Lichess Daily Puzzle",
+    "description": "Solve a daily tactical chess position.",
+    "url": "https://lichess.org/training/daily"
+  },
+  {
+    "id": 98,
+    "name": "Lie of Sight",
+    "description": "Reconstruct sight lines to determine who is lying.",
+    "url": "https://lieofsight.com/"
+  },
+  {
+    "id": 99,
+    "name": "Little Plot",
+    "description": "Place buildings to maximize a town's score.",
+    "url": "https://littleplotgame.com/"
+  },
+  {
+    "id": 100,
+    "name": "LoLdle",
+    "description": "Identify League of Legends champions from clues.",
+    "url": "https://loldle.net/"
+  },
+  {
+    "id": 101,
+    "name": "Lyricle",
+    "description": "Identify a song from its lyrics.",
+    "url": "https://www.lyricle.app/"
+  },
+  {
+    "id": 102,
+    "name": "Mapster",
+    "description": "Assemble a map from its country pieces.",
+    "url": "https://mapster.teuteuf.fr/"
+  },
+  {
+    "id": 103,
+    "name": "Mathler",
+    "description": "Deduce an equation equal to the supplied number.",
+    "url": "https://www.mathler.com/"
+  },
+  {
+    "id": 104,
+    "name": "Meccha Chameleon",
+    "description": "Find a camouflaged figure within a photograph.",
+    "url": "https://kmufti.com/chameleon/"
+  },
+  {
+    "id": 105,
+    "name": "Metaflora",
+    "description": "Identify a plant using its taxonomic relationships.",
+    "url": "https://flora.metazooa.com/"
+  },
+  {
+    "id": 106,
+    "name": "Metazooa",
+    "description": "Identify an animal using taxonomic relationships.",
+    "url": "https://metazooa.com/"
+  },
+  {
+    "id": 107,
+    "name": "Minecraftle",
+    "description": "Deduce the target Minecraft crafting recipe.",
+    "url": "https://minecraftle.zachmanson.com/"
+  },
+  {
+    "id": 108,
+    "name": "Minigolfle",
+    "description": "Play a daily minigolf course.",
+    "url": "https://minigolfle.com/"
+  },
+  {
+    "id": 109,
+    "name": "Minute Cryptic",
+    "description": "Solve a single cryptic crossword clue.",
+    "url": "https://www.minutecryptic.com/"
+  },
+  {
+    "id": 110,
+    "name": "Moviedle",
+    "description": "Recognize a film from a rapidly compressed playback.",
+    "url": "https://moviedle.xyz/"
+  },
+  {
+    "id": 111,
+    "name": "Murdle",
+    "description": "Solve a fictional murder mystery using logic.",
+    "url": "https://murdle.com/"
+  },
+  {
+    "id": 112,
+    "name": "Nanizo",
+    "description": "Answer ten general knowledge questions.",
+    "url": "https://nanizo.com/en/daily/"
+  },
+  {
+    "id": 113,
+    "name": "Nerdle",
+    "description": "Guess a hidden arithmetic equation.",
+    "url": "https://nerdlegame.com/"
+  },
+  {
+    "id": 114,
+    "name": "Noillirk",
+    "description": "Name familiar answers to open-ended trivia prompts.",
+    "url": "https://pufferparty.org/noillirk/"
+  },
+  {
+    "id": 115,
+    "name": "NonoDaily",
+    "description": "Complete a daily picture logic puzzle.",
+    "url": "https://www.nonodaily.com/"
+  },
+  {
+    "id": 116,
+    "name": "Numble",
+    "description": "Combine numbers and operators to reach a target.",
+    "url": "https://numble.wtf/"
+  },
+  {
+    "id": 117,
+    "name": "Numgrove",
+    "description": "Construct a number tree to reach a target.",
+    "url": "https://numgrove.com/"
+  },
+  {
+    "id": 118,
+    "name": "NYNR",
+    "description": "Trace words using patterns on a letter grid.",
+    "url": "https://nynr.day/"
+  },
+  {
+    "id": 119,
+    "name": "Octordle",
+    "description": "Solve eight hidden words at once.",
+    "url": "https://www.britannica.com/games/octordle/"
+  },
+  {
+    "id": 120,
+    "name": "One Step Late",
+    "description": "Coordinate your movements with a delayed shadow.",
+    "url": "https://arkai.win/games/one-step-late/"
+  },
+  {
+    "id": 121,
+    "name": "One Up Puzzle",
+    "description": "Fill a number grid without violating its constraints.",
+    "url": "https://www.oneuppuzzle.com/"
+  },
+  {
+    "id": 122,
+    "name": "Originle",
+    "description": "Guess someone's country using video clues.",
+    "url": "https://originle.app/"
+  },
+  {
+    "id": 123,
+    "name": "Pedantle",
+    "description": "Identify a hidden Wikipedia article.",
+    "url": "https://pedantle.certitudes.org/"
+  },
+  {
+    "id": 124,
+    "name": "Picsey",
+    "description": "Identify an image from sampled pixels.",
+    "url": "https://picsey.io/"
+  },
+  {
+    "id": 125,
+    "name": "Pictle",
+    "description": "Identify a hidden picture as it is revealed.",
+    "url": "https://pictle.org/"
+  },
+  {
+    "id": 126,
+    "name": "Pips",
+    "description": "Arrange dominoes to satisfy regional conditions.",
+    "url": "https://www.nytimes.com/games/pips"
+  },
+  {
+    "id": 127,
+    "name": "Play Color Guesser",
+    "description": "Reconstruct colours from memory.",
+    "url": "https://playcolorguesser.com/"
+  },
+  {
+    "id": 128,
+    "name": "Play Higher Lower",
+    "description": "Compare numerical facts and choose the larger value.",
+    "url": "https://playhigherlower.com/daily"
+  },
+  {
+    "id": 129,
+    "name": "Plotwords",
+    "description": "Identify a film using plot keywords.",
+    "url": "https://plotwords.com/daily"
+  },
+  {
+    "id": 130,
+    "name": "Poeltl",
+    "description": "Identify an NBA player from attribute clues.",
+    "url": "https://poeltl.nbpa.com/"
+  },
+  {
+    "id": 131,
+    "name": "Pokedle",
+    "description": "Identify a mystery Pokémon using its attributes.",
+    "url": "https://pokedle.net/"
+  },
+  {
+    "id": 132,
+    "name": "Pokedoku",
+    "description": "Fill a grid with Pokémon matching two criteria.",
+    "url": "https://pokedoku.com/"
+  },
+  {
+    "id": 133,
+    "name": "Polygonle",
+    "description": "Use matching shapes to identify repeated letters in a word.",
+    "url": "https://www.polygonle.com/"
+  },
+  {
+    "id": 134,
+    "name": "Puckdoku",
+    "description": "Name hockey players matching intersecting requirements.",
+    "url": "https://www.puckdoku.com/"
+  },
+  {
+    "id": 135,
+    "name": "putt.day",
+    "description": "Complete a daily minigolf course.",
+    "url": "https://putt.day/play"
+  },
+  {
+    "id": 136,
+    "name": "Quordle",
+    "description": "Solve four word grids simultaneously.",
+    "url": "https://www.merriam-webster.com/games/quordle/"
+  },
+  {
+    "id": 137,
+    "name": "Rankle",
+    "description": "Sort items according to the day's ranking criterion.",
+    "url": "https://www.rankle.app/"
+  },
+  {
+    "id": 138,
+    "name": "Real Bird Fake Bird",
+    "description": "Distinguish genuine bird names from invented ones.",
+    "url": "https://realbirdfakebird.com/"
+  },
+  {
+    "id": 139,
+    "name": "Redactle",
+    "description": "Uncover a redacted article by guessing its words.",
+    "url": "https://redactle.net/"
+  },
+  {
+    "id": 140,
+    "name": "Relatle",
+    "description": "Find a path between related musical artists.",
+    "url": "https://relatle.io/"
+  },
+  {
+    "id": 141,
+    "name": "Revealed",
+    "description": "Identify an image as more clues appear.",
+    "url": "https://www.britannica.com/games/revealed"
+  },
+  {
+    "id": 142,
+    "name": "Reversle",
+    "description": "Reconstruct the guesses of a completed word puzzle.",
+    "url": "https://reversle.net/"
+  },
+  {
+    "id": 143,
+    "name": "riddl.ing",
+    "description": "Solve a lateral-thinking riddle.",
+    "url": "https://riddl.ing/"
+  },
+  {
+    "id": 144,
+    "name": "Riddle of the Day",
+    "description": "Solve a short riddle.",
+    "url": "https://brainbreaklab.com/riddle-of-the-day/"
+  },
+  {
+    "id": 145,
+    "name": "Rogule",
+    "description": "Complete a short daily roguelike adventure.",
+    "url": "https://rogule.com/"
+  },
+  {
+    "id": 146,
+    "name": "Rulebreaker",
+    "description": "Decode a phrase by arranging cipher transformations.",
+    "url": "https://bludle.com/rulebreaker/"
+  },
+  {
+    "id": 147,
+    "name": "Satle",
+    "description": "Identify a city from satellite imagery.",
+    "url": "https://satle.ca/"
+  },
+  {
+    "id": 148,
+    "name": "Scores",
+    "description": "Build high-scoring words from a daily board.",
+    "url": "https://scores.lol/"
+  },
+  {
+    "id": 149,
+    "name": "Scrandle",
+    "description": "Compare stadium meals and predict the higher-rated one.",
+    "url": "https://scrandle.com/"
+  },
+  {
+    "id": 150,
+    "name": "Scrimp",
+    "description": "Fit given words into a limited number of spaces.",
+    "url": "https://playscrimp.com/"
+  },
+  {
+    "id": 151,
+    "name": "Semantle",
+    "description": "Guess a secret word using meaning-based clues.",
+    "url": "https://semantle.com/"
+  },
+  {
+    "id": 152,
+    "name": "Shikaku of the Day",
+    "description": "Divide a grid into rectangles of specified sizes.",
+    "url": "https://shikakuofthe.day/"
+  },
+  {
+    "id": 153,
+    "name": "Shinro Garden",
+    "description": "Locate flowers using directional and numerical clues.",
+    "url": "https://shinro-garden.daily-game.page/"
+  },
+  {
+    "id": 154,
+    "name": "Shople",
+    "description": "Deduce a mystery brand from company attributes.",
+    "url": "https://playshople.com/"
+  },
+  {
+    "id": 155,
+    "name": "SizeGuess",
+    "description": "Estimate the dimensions of real-world objects.",
+    "url": "https://sizeguess.com/"
+  },
+  {
+    "id": 156,
+    "name": "Sound of Sliver",
+    "description": "Recognize songs from very short audio fragments.",
+    "url": "https://soundofsliver.com/"
+  },
+  {
+    "id": 157,
+    "name": "Spot the Differences",
+    "description": "Find differences between two similar images.",
+    "url": "https://www.spot-differences.com/"
+  },
+  {
+    "id": 158,
+    "name": "Spotle",
+    "description": "Identify a mystery musical artist using attribute clues.",
+    "url": "https://spotle.io/"
+  },
+  {
+    "id": 159,
+    "name": "Squardle",
+    "description": "Solve intersecting words using letter feedback.",
+    "url": "https://fubargames.se/squardle/"
+  },
+  {
+    "id": 160,
+    "name": "Squaredle",
+    "description": "Discover words by connecting neighbouring letters.",
+    "url": "https://squaredle.app/"
+  },
+  {
+    "id": 161,
+    "name": "Squareword",
+    "description": "Complete a square of intersecting words.",
+    "url": "https://squareword.org/"
+  },
+  {
+    "id": 162,
+    "name": "Squishy Billiards",
+    "description": "Solve a billiards trick-shot puzzle.",
+    "url": "https://squishybilliards.com/"
+  },
+  {
+    "id": 163,
+    "name": "Stacks",
+    "description": "Solve a sequence of linked word clues.",
+    "url": "https://www.theatlantic.com/games/stacks/"
+  },
+  {
+    "id": 164,
+    "name": "Stardle",
+    "description": "Identify an astronomical object using data clues.",
+    "url": "https://stardlegame.github.io/stardle/"
+  },
+  {
+    "id": 165,
+    "name": "Steamdle",
+    "description": "Identify a Steam game from player reviews.",
+    "url": "https://steamdle.com/"
+  },
+  {
+    "id": 166,
+    "name": "Stepwords",
+    "description": "Build a staircase of increasingly long words.",
+    "url": "https://stepwords.xyz/"
+  },
+  {
+    "id": 167,
+    "name": "Strands",
+    "description": "Find themed words and a connecting phrase.",
+    "url": "https://www.nytimes.com/games/strands"
+  },
+  {
+    "id": 168,
+    "name": "Sudoku",
+    "description": "Fill a grid with numbers without repetitions.",
+    "url": "https://www.nytimes.com/puzzles/sudoku"
+  },
+  {
+    "id": 169,
+    "name": "Summle",
+    "description": "Combine small numbers to make a target total.",
+    "url": "https://summle.net/"
+  },
+  {
+    "id": 170,
+    "name": "Sumplete",
+    "description": "Remove numbers to match row and column totals.",
+    "url": "https://sumplete.com/daily"
+  },
+  {
+    "id": 171,
+    "name": "Sunset",
+    "description": "Identify the six matching sets in a board.",
+    "url": "https://sunset.daily-game.page/"
+  },
+  {
+    "id": 172,
+    "name": "The Wiki Game Daily",
+    "description": "Navigate between Wikipedia articles through links.",
+    "url": "https://www.thewikigamedaily.com/"
+  },
+  {
+    "id": 173,
+    "name": "Think in Odds",
+    "description": "Solve a probability question.",
+    "url": "https://thinkinodds.com/"
+  },
+  {
+    "id": 174,
+    "name": "Thrice",
+    "description": "Answer three trivia questions using limited guesses.",
+    "url": "https://thrice.geekswhodrink.com/"
+  },
+  {
+    "id": 175,
+    "name": "Tightrope",
+    "description": "Answer consecutive questions correctly.",
+    "url": "https://www.britannica.com/quiz/tightrope"
+  },
+  {
+    "id": 176,
+    "name": "Timdle",
+    "description": "Sort events from earliest to latest.",
+    "url": "https://www.timdle.com/"
+  },
+  {
+    "id": 177,
+    "name": "TimeGuessr",
+    "description": "Estimate where and when photographs were taken.",
+    "url": "https://timeguessr.com/"
+  },
+  {
+    "id": 178,
+    "name": "Tradle",
+    "description": "Identify a country using its exports.",
+    "url": "https://oec.world/en/games/tradle"
+  },
+  {
+    "id": 179,
+    "name": "Travle",
+    "description": "Find a route between countries through shared borders.",
+    "url": "https://travle.earth/"
+  },
+  {
+    "id": 180,
+    "name": "Triplet",
+    "description": "Find three letters that complete multiple words.",
+    "url": "https://triplet.daily-game.page/"
+  },
+  {
+    "id": 181,
+    "name": "Uncommon Trivia",
+    "description": "Find less obvious correct answers to trivia questions.",
+    "url": "https://www.uncommontrivia.com/"
+  },
+  {
+    "id": 182,
+    "name": "Waffle",
+    "description": "Swap letters to complete a grid of words.",
+    "url": "https://wafflegame.net/"
+  },
+  {
+    "id": 183,
+    "name": "Weaver",
+    "description": "Transform one word into another one letter at a time.",
+    "url": "https://weavergame.org/"
+  },
+  {
+    "id": 184,
+    "name": "Weddle",
+    "description": "Identify a mystery NFL player.",
+    "url": "https://www.weddlegame.com/"
+  },
+  {
+    "id": 185,
+    "name": "WhenTaken",
+    "description": "Guess the year and location of historical images.",
+    "url": "https://whentaken.com/"
+  },
+  {
+    "id": 186,
+    "name": "Whereabouts",
+    "description": "Locate a mystery street-level scene on a map.",
+    "url": "https://whereabouts.earth/daily/"
+  },
+  {
+    "id": 187,
+    "name": "Wherecast",
+    "description": "Identify a city using a real weather forecast.",
+    "url": "https://wherecast.com"
+  },
+  {
+    "id": 188,
+    "name": "WhereTaken",
+    "description": "Guess the location of a photograph.",
+    "url": "https://wheretaken.teuteuf.fr/"
+  },
+  {
+    "id": 189,
+    "name": "Wikitrivia",
+    "description": "Insert historical events into a growing timeline.",
+    "url": "https://wikitrivia.tomjwatson.com/daily"
+  },
+  {
+    "id": 190,
+    "name": "WitLocked Daily Lock",
+    "description": "Investigate an illustrated scene to unlock a puzzle.",
+    "url": "https://witlocked.com/puzzles/daily-lock"
+  },
+  {
+    "id": 191,
+    "name": "Word Bridge",
+    "description": "Find a word that connects two other words.",
+    "url": "https://bludle.com/wordbridge/"
+  },
+  {
+    "id": 192,
+    "name": "Word Peaks",
+    "description": "Guess a word using alphabetical letter hints.",
+    "url": "https://vegeta897.github.io/word-peaks/"
+  },
+  {
+    "id": 193,
+    "name": "Word Seesaw",
+    "description": "Swap letters until each row matches its clue.",
+    "url": "https://wordseesaw.com/"
+  },
+  {
+    "id": 194,
+    "name": "word.golf",
+    "description": "Connect two words through semantic associations.",
+    "url": "https://word.golf/"
+  },
+  {
+    "id": 195,
+    "name": "Wordchute",
+    "description": "Make words from falling letter tiles.",
+    "url": "https://wordchute.com/"
+  },
+  {
+    "id": 196,
+    "name": "Wordclips",
+    "description": "Arrange letter pairs to form words matching a theme.",
+    "url": "https://kindaneatgames.com/wordclips/"
+  },
+  {
+    "id": 197,
+    "name": "Wordiply",
+    "description": "Find long words containing a supplied letter sequence.",
+    "url": "https://www.wordiply.com/"
+  },
+  {
+    "id": 198,
+    "name": "Wordle",
+    "description": "Guess a five-letter word in six attempts.",
+    "url": "https://www.nytimes.com/games/wordle/index.html"
+  },
+  {
+    "id": 199,
+    "name": "Wordpaths",
+    "description": "Trace nonintersecting paths that spell words.",
+    "url": "https://kindaneatgames.com/wordpaths/"
+  },
+  {
+    "id": 200,
+    "name": "Worldle",
+    "description": "Identify a country from its outline.",
+    "url": "https://worldle.teuteuf.fr/"
+  }
+]

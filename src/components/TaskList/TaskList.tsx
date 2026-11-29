@@ -1,8 +1,8 @@
-import type { Task } from '../../types/task'
+import type { DailyGame } from '../../types/dailyGame'
 import './TaskList.css'
 
 interface TaskListProps {
-  tasks: readonly Task[]
+  tasks: readonly DailyGame[]
   completedTaskIds: readonly number[]
   onTaskToggle: (taskId: number) => void
   disabled: boolean
@@ -16,20 +16,39 @@ function TaskList({
 }: TaskListProps) {
   return (
     <section className="task-list">
-      <h2 className="task-list-title">Today's Tasks</h2>
+      <h2 className="task-list-title">Today's Games</h2>
 
       <ul className="task-list-items">
-        {tasks.map(task => (
-          <li key={task.id}>
-            <label className="task-list-item">
+        {tasks.map(game => (
+          <li key={game.id} className="task-list-item">
+            <label className="task-list-label">
               <input
                 type="checkbox"
-                checked={completedTaskIds.includes(task.id)}
-                onChange={() => onTaskToggle(task.id)}
+                checked={completedTaskIds.includes(game.id)}
+                onChange={() => onTaskToggle(game.id)}
                 disabled={disabled}
               />
-              <span>{task.description}</span>
+
+              <span className="task-list-details">
+                <span className="task-list-name">
+                  {game.name}
+                </span>
+
+                <span className="task-list-description">
+                  {game.description}
+                </span>
+              </span>
             </label>
+
+            <a
+              className="task-list-link"
+              href={game.url}
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label={`Play ${game.name}`}
+            >
+              Play
+            </a>
           </li>
         ))}
       </ul>
