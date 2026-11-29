@@ -23,7 +23,7 @@ export function getMillisecondsUntilMidnight(date: Date): number {
 }
 
 export function formatCountdown(milliseconds: number): string {
-  const totalSeconds = Math.ceil(milliseconds / 1000)
+  const totalSeconds = Math.ceil(Math.max(0, milliseconds) / 1000)
 
   const hours = Math.floor(totalSeconds / 3600)
   const minutes = Math.floor((totalSeconds % 3600) / 60)

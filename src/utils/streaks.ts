@@ -9,7 +9,9 @@ export function calculateStreaks(
   completedDates: readonly string[],
   today: string,
 ): Streaks {
-  const sortedDates = [...new Set(completedDates)].filter(date => date <= today).sort()
+  const sortedDates = [...new Set(completedDates)]
+    .filter(date => date <= today)
+    .sort()
 
   let consecutiveDays = 0
   let bestStreak = 0
@@ -28,7 +30,10 @@ export function calculateStreaks(
 
   const yesterday = getPreviousDateKey(today)
 
-  const currentStreak = lastCompletedDate === today || lastCompletedDate === yesterday ? consecutiveDays : 0
+  const currentStreak = 
+    lastCompletedDate === today || lastCompletedDate === yesterday 
+    ? consecutiveDays 
+    : 0
 
   return {
     currentStreak,

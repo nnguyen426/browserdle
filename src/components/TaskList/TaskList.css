@@ -23,3 +23,11 @@
   flex-shrink: 0;
   margin: 0.25rem 0 0;
 }
+
+.task-list-item span {
+  overflow-wrap: anywhere;
+}
+
+.task-list-item:has(input:disabled) {
+  cursor: not-allowed;
+}

@@ -1,7 +1,14 @@
 :root {
+  --color-text: #222222;
+  --color-text-muted: #666666;
+  --color-background: #ffffff;
+  --color-border: #e5e7eb;
+  --color-accent: #5275cf;
+  --color-success: #29834c;
+
   font-family: Arial, sans-serif;
-  color: #222222;
-  background-color: #ffffff;
+  color: var(--color-text);
+  background-color: var(--color-background);
   line-height: 1.5;
 }
 

@@ -1,9 +1,5 @@
+import type { Task } from '../../types/task'
 import './TaskList.css'
-
-interface Task {
-  id: number
-  description: string
-}
 
 interface TaskListProps {
   tasks: readonly Task[]

@@ -44,6 +44,10 @@ export async function loadProgressHistory(): Promise<ProgressHistory> {
 export async function saveProgressHistory(
   history: ProgressHistory,
 ): Promise<void> {
+  if (!isProgressHistory(history)) {
+    throw new Error('Cannot save invalid progress history')
+  }
+
   const { default: browser } = await import('webextension-polyfill')
 
   await browser.storage.local.set({
