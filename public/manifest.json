@@ -4,8 +4,20 @@
   "version": "0.1.0",
   "description": "The daily game of daily games.",
   "permissions": ["storage"],
+  "icons": {
+    "16": "icons/browserdle16.png",
+    "32": "icons/browserdle32.png",
+    "48": "icons/browserdle48.png",
+    "96": "icons/browserdle96.png",
+    "128": "icons/browserdle128.png"
+  },
   "action": {
     "default_title": "Browserdle",
-    "default_popup": "index.html"
+    "default_popup": "index.html",
+    "default_icon": {
+      "16": "icons/browserdle16.png",
+      "32": "icons/browserdle32.png",
+      "48": "icons/browserdle48.png"
+    }
   }
 }

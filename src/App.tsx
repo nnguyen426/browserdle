@@ -61,7 +61,15 @@ function App() {
   return (
     <main className="app">
       <header className="app-header">
-        <h1 className="app-title">Browserdle</h1>
+        <div className="app-brand">
+          <img
+            className="app-logo"
+            src={`${import.meta.env.BASE_URL}icons/browserdle.svg`}
+            alt=""
+          />
+          <h1 className="app-title">Browserdle</h1>
+        </div>
+
         <p className="app-description">
           The daily game of daily games.
         </p>
@@ -89,6 +97,18 @@ function App() {
         currentStreak={currentStreak}
         bestStreak={bestStreak}
       />
+
+      <footer className="app-footer">
+        <span>☕ Enjoying Browserdle?</span>{' '}
+        <a
+          className="app-support-link"
+          href="https://ko-fi.com/gogglescat"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          Support me on Ko-fi
+        </a>
+      </footer>
     </main>
   )
 }
