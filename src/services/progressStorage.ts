@@ -3,6 +3,8 @@ import type { DailyGame } from '../types/dailyGame'
 export interface DailyProgressRecord {
   readonly games: readonly DailyGame[]
   readonly completedTaskIds: readonly number[]
+  readonly firstOpenedAt?: number
+  readonly suspiciousCompletion?: boolean
 }
 
 export type ProgressHistory = Record<string, DailyProgressRecord>
@@ -59,6 +61,27 @@ function isDailyProgress(
     !Array.isArray(value.completedTaskIds) ||
     value.games.length !== 4 ||
     !value.games.every(isDailyGame)
+  ) {
+    return false
+  }
+
+  const { firstOpenedAt, suspiciousCompletion } =
+  value as Record<string, unknown>
+
+  if (
+    firstOpenedAt !== undefined &&
+    (
+      typeof firstOpenedAt !== 'number' ||
+      !Number.isSafeInteger(firstOpenedAt) ||
+      firstOpenedAt <= 0
+    )
+  ) {
+    return false
+  }
+
+  if (
+    suspiciousCompletion !== undefined &&
+    typeof suspiciousCompletion !== 'boolean'
   ) {
     return false
   }

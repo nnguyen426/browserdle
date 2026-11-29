@@ -4,12 +4,14 @@ interface DailyProgressProps {
   completedCount: number
   requiredCount: number
   totalCount: number
+  suspiciousCompletion: boolean
 }
 
 function DailyProgress({
   completedCount,
   requiredCount,
   totalCount,
+  suspiciousCompletion,
 }: DailyProgressProps) {
   const progressCount = Math.min(completedCount, requiredCount)
   const isDayComplete = completedCount >= requiredCount
@@ -41,11 +43,19 @@ function DailyProgress({
       </div>
 
       <p
-        className={`daily-progress-message${isDayComplete ? ' is-complete' : ''}`}
+        className={`daily-progress-message${
+          isDayComplete
+            ? suspiciousCompletion
+              ? ' is-suspicious'
+              : ' is-complete'
+            : ''
+        }`}
         aria-live="polite"
       >
         {isDayComplete
-          ? 'Daily challenge completed!'
+          ? suspiciousCompletion
+            ? 'Three games in under a minute? Sure... 🤨'
+            : 'Daily challenge completed!'
           : completedCount === 0
             ? `Complete any ${requiredCount} of the ${totalCount} games.`
             : `Complete ${remainingCount} more ${remainingCount === 1 ? 'game' : 'games'} to finish today's challenge.`}

@@ -4,8 +4,10 @@ import {
   saveDailyProgress,
 } from '../services/progressStorage'
 import { getLocalDateKey } from '../utils/dates'
-import type { ProgressHistory } from '../services/progressStorage'
+import type { DailyProgressRecord, ProgressHistory } from '../services/progressStorage'
 import type { DailyGame } from '../types/dailyGame'
+
+const MIN_COMPLETION_TIME_MS = 60_000
 
 export function useDailyProgress(
   today: string,
@@ -44,6 +46,47 @@ export function useDailyProgress(
     }
   }, [])
 
+  useEffect(() => {
+    if (
+      progressHistory === null ||
+      progressHistory[today] !== undefined ||
+      isSaving
+    ) {
+      return
+    }
+
+    let ignore = false
+
+    const initialProgress: DailyProgressRecord = {
+      games: generatedGames,
+      completedTaskIds: [],
+      firstOpenedAt: Date.now(),
+      suspiciousCompletion: false,
+    }
+
+    saveDailyProgress(today, initialProgress)
+      .then(() => {
+        if (!ignore) {
+          setProgressHistory(history => ({
+            ...history,
+            [today]: initialProgress,
+          }))
+          setStorageError(null)
+        }
+      })
+      .catch(error => {
+        console.error(error)
+
+        if (!ignore) {
+          setStorageError('Unable to initialize daily progress.')
+        }
+      })
+
+    return () => {
+      ignore = true
+    }
+  }, [today, generatedGames, progressHistory, isSaving])
+
   const todayProgress = progressHistory?.[today]
 
   const dailyGames = todayProgress?.games ?? generatedGames
@@ -51,8 +94,10 @@ export function useDailyProgress(
   const completedTaskIds = todayProgress?.completedTaskIds ?? []
   const completedCount = completedTaskIds.length
 
-  const isLoading = progressHistory === null && storageError === null
-  const isReady = progressHistory !== null
+  const isReady =
+    progressHistory !== null &&
+    todayProgress !== undefined
+  const isLoading = !isReady && storageError === null
 
   const completedDates = Object.entries(progressHistory ?? {})
     .filter(
@@ -74,13 +119,35 @@ export function useDailyProgress(
       return
     }
 
+    if (todayProgress === undefined) {
+      return
+    }
+
     const nextCompletedIds = completedTaskIds.includes(taskId)
       ? completedTaskIds.filter(id => id !== taskId)
       : [...completedTaskIds, taskId]
 
-    const nextProgress = {
-      games: dailyGames,
+    const isNewlyCompleted =
+      completedTaskIds.length < requiredTaskCount &&
+      nextCompletedIds.length >= requiredTaskCount
+
+    const elapsedTime =
+      todayProgress.firstOpenedAt === undefined
+        ? null
+        : Date.now() - todayProgress.firstOpenedAt
+
+    const isSuspicious =
+      isNewlyCompleted &&
+      elapsedTime !== null &&
+      elapsedTime >= 0 &&
+      elapsedTime < MIN_COMPLETION_TIME_MS
+
+    const nextProgress: DailyProgressRecord = {
+      ...todayProgress,
       completedTaskIds: nextCompletedIds,
+      suspiciousCompletion:
+        todayProgress.suspiciousCompletion === true ||
+        isSuspicious,
     }
 
     saveInProgress.current = true
@@ -117,5 +184,7 @@ export function useDailyProgress(
     isSaving,
     storageError,
     toggleTask,
+    suspiciousCompletion:
+      todayProgress?.suspiciousCompletion === true,
   }
 }

@@ -1,3 +1,4 @@
+import { useMemo } from 'react'
 import DailyProgress from './components/DailyProgress/DailyProgress'
 import StreakCounter from './components/StreakCounter/StreakCounter'
 import TaskList from './components/TaskList/TaskList'
@@ -19,10 +20,13 @@ function App() {
   const currentTime = useCurrentTime()
   const today = getLocalDateKey(currentTime)
 
-  const generatedGames = selectDailyGames(
-    GAME_LIBRARY,
-    today,
-    DAILY_GAME_COUNT,
+  const generatedGames = useMemo(
+    () => selectDailyGames(
+      GAME_LIBRARY,
+      today,
+      DAILY_GAME_COUNT,
+    ),
+    [today],
   )
 
   const {
@@ -35,6 +39,7 @@ function App() {
     isSaving,
     storageError,
     toggleTask,
+    suspiciousCompletion,
   } = useDailyProgress(
     today,
     REQUIRED_TASK_COUNT,
@@ -91,6 +96,7 @@ function App() {
         completedCount={completedCount}
         requiredCount={REQUIRED_TASK_COUNT}
         totalCount={dailyGames.length}
+        suspiciousCompletion={suspiciousCompletion}
       />
 
       <StreakCounter

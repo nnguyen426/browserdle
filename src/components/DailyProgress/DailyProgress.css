@@ -60,3 +60,8 @@
   color: var(--color-success);
   font-weight: 600;
 }
+
+.daily-progress-message.is-suspicious {
+  color: var(--color-error);
+  font-weight: 600;
+}
