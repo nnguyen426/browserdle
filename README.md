@@ -60,9 +60,7 @@ Browserdle links to independently operated websites, which are subject to their 
 
 ## AI-Assisted Development
 
-Browserdle was developed with extensive assistance from generative AI tools for implementation, interface design, artwork, research, and troubleshooting.
-
-Project requirements, design decisions, feature selection, integration, and manual testing were directed by the developer.
+Browserdle was developed with assistance from generative AI tools.
 
 ## Acknowledgements
 
